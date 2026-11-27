@@ -23,6 +23,3 @@ Git workflows, API interaction, and Markdown documentation
 - LinkedIn : www.linkedin.com/in/vanshika-rawat-8063783a4
 - Email : 2601730079.krmu.edu.in
 
-- LinkedIn : [Your LinkedIn Profile URL]
-
-- Email : [Your college email address]
